@@ -1,0 +1,25 @@
+{
+  "baseline_targets": {
+    "dev": {
+      "f1_mean": 0.7686396157469073,
+      "median_latency_ms": 28.406129218637943,
+      "parser": "trafilatura"
+    },
+    "test": {
+      "f1_mean": 0.8164364009392544,
+      "median_latency_ms": 24.28480440285057,
+      "parser": "trafilatura"
+    }
+  },
+  "feature_set": "cheap",
+  "num_runs": 10,
+  "parsers": [
+    "trafilatura",
+    "trafilatura_fast",
+    "hgb_best_f1_real_routed"
+  ],
+  "router": "hgb_best_f1_real_routed",
+  "router_training": "trained once on dev before timed runs; training time excluded",
+  "run_timestamp": "2026-06-09T16:05:18.055224+00:00",
+  "split": "test"
+}

@@ -1,0 +1,5 @@
+router,label_policy,selection_split,max_leaf_nodes,min_samples_leaf,l2_regularization,learning_rate,max_iter,validation_f1_mean,validation_median_latency_ms,validation_label_accuracy,validation_pages,num_leaves,min_child_samples,n_estimators,reg_lambda
+hgb_tuned,best_f1,dev_validation,15.0,50.0,0.5,0.05,80.0,0.7902870493849964,26.330791413784027,0.5413333333333333,375,,,,
+hgb_tuned,fastest_acceptable,dev_validation,20.0,50.0,0.5,0.05,150.0,0.7524248888748922,21.91622939426452,0.504,375,,,,
+lgbm_tuned,best_f1,dev_validation,,,,0.03,,0.7963487273801843,27.75216702139005,0.5626666666666666,375,31.0,50.0,50.0,1.0
+lgbm_tuned,fastest_acceptable,dev_validation,,,,0.05,,0.7542144469110834,22.568604967091233,0.528,375,15.0,100.0,100.0,1.0

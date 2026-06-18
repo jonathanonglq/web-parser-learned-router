@@ -1,0 +1,4 @@
+split,selected_parser,rows,pages,percent
+test,justext,600,60.0,0.11741682974559686
+test,readability,1180,118.0,0.2309197651663405
+test,trafilatura_fast,3330,333.0,0.6516634050880626

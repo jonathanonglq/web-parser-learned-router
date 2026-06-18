@@ -1,0 +1,33 @@
+{
+  "baseline_targets": {
+    "dev": {
+      "f1_mean": 0.7686396157469073,
+      "median_latency_ms": 28.406129218637943,
+      "parser": "trafilatura"
+    },
+    "test": {
+      "f1_mean": 0.8164364009392544,
+      "median_latency_ms": 24.28480440285057,
+      "parser": "trafilatura"
+    }
+  },
+  "candidate_parsers": [
+    "justext",
+    "readability",
+    "trafilatura_fast"
+  ],
+  "fastest_acceptable_tolerance": 0.03,
+  "feature_set": "cheap",
+  "label_policies": [
+    "best_f1",
+    "fastest_acceptable"
+  ],
+  "routers": [
+    "oracle",
+    "logreg",
+    "hgb",
+    "hgb_tuned",
+    "lgbm_tuned"
+  ],
+  "run_timestamp": "2026-06-08T15:15:38.530772+00:00"
+}
